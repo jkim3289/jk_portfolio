@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+	<image 
+    xlinkHref="../../Images/jk_logo.png"
+    x="108"
+    y="108"
+    width="1024"
+    height="1024"
+  />
+	<style>
+		tspan { white-space:pre }
+	</style>
+	<use id="Page 1" href="#img1" x="108" y="108" />
+</svg>
