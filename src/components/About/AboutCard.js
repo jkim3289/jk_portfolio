@@ -12,11 +12,7 @@ function AboutCard() {
             from <span className="purple">Atlanta, Georgia</span>.
             <br />
             I’m currently studying Computer Science at{" "}
-            <span className="purple">Georgia State University</span> at{" "}
-            <span className="purple">Juspay</span>.
-            <br />I hold an Integrated M.Sc. (IMSc) in{" "}
-            <span className="purple">Mathematics and Computing</span> from{" "}
-            <span className="purple">BIT Mesra</span>.
+            <span className="purple">Georgia State University</span>.
             <br />
             <br />
             Outside of coding, I love engaging in activities that keep me
@@ -25,7 +21,7 @@ function AboutCard() {
 
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Games 🎮
+              <ImPointRight /> Playing Guitar 🎸
             </li>
             <li className="about-activity">
               <ImPointRight /> Writing Tech Blogs ✍️
@@ -36,9 +32,9 @@ function AboutCard() {
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Strive to build things that make a difference!"{" "}
+            "Never stop learning, because life never stops teaching."{" "}
           </p>
-          <footer className="blockquote-footer">Soumyajit</footer>
+          <footer className="blockquote-footer">Kirill Korshikov</footer>
         </blockquote>
       </Card.Body>
     </Card>

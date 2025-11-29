@@ -13,10 +13,10 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves building reliable, scalable products.
+              I’m a <b className="purple">Software Engineer</b> and <b className="purple">Compouter Science student</b> at Georgia State University who loves building reliable, scalable products.
               Over time, I’ve explored several
               technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              systems that are both scalable and secure.
               <br />
               <br />
               I’m proficient in
